@@ -15,15 +15,15 @@ In order to do this properly, it helps to define what problems you are trying to
 
 After engaging in this exercise, we came up with the following result:
 
-![Whiteboard for 2016-12-12 meeting](https://slack-files.com/T26V10BMH-F3DUK5L4S-07525d12f1)
+![Whiteboard for 2016-12-12 meeting](https://hackoregon.github.io/emergency-response/img/IMG_20161212_192900.jpg)
 
 To transcribe these notes:
 
-**NB**: '*' means Portland Fire and Rescue employees, police officers, and citizens 
+**NB**: `*` means Portland Fire and Rescue employees, police officers, and citizens 
 
-We are making APIs for * to access data so that they can do (whatever they want).  We decided to leave the definition of (whatever they want) until after the [[future meeting|2016-12-21-Meeting-Notes]] with the representative of Portland Fire & Rescue.
+We are making APIs for `*` to access data so that they can do (whatever they want).  We decided to leave the definition of (whatever they want) until after the [[future meeting|2016-12-21-Meeting-Notes]] with the representative of Portland Fire & Rescue.
 
-We are making maps for * to consume the above data so that they can better understand (?).  Again, we left the particulars for after the coming meeting.
+We are making maps for `*` to consume the above data so that they can better understand (?).  Again, we left the particulars for after the coming meeting.
 
 We are making models for (someone) to predict (something) so that (outcome).  At this point we stopped the exercise, as it was clear that without the coming meeting it was too difficult to predict what models we wanted to try to make for whom, if any.
 
