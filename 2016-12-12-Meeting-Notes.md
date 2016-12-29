@@ -15,7 +15,7 @@ In order to do this properly, it helps to define what problems you are trying to
 
 After engaging in this exercise, we came up with the following result:
 
-![Whiteboard for 2016-12-12 meeting](https://hackoregon.github.io/emergency-response/img/IMG_20161212_192900.jpg)
+![Whiteboard for 2016-12-12 meeting](https://hackoregon.github.io/emergency-response/img/20161212notes.jpg)
 
 To transcribe these notes:
 
