@@ -6,9 +6,9 @@ Hack Oregon 2016 Winter Season
 
 ## Important Links
 
-[[Product Statements|non-existant-page]]
+[[Product Statements|Product-Statements]]
 
-[[Meeting Notes|non-existant-page]]
+[[Meeting Notes|Meeting-Notes]]
 
 ---
 
