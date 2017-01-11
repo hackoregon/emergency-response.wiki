@@ -6,7 +6,7 @@ Admittedly, I (Kyle) went in under the assumption I was going to pick their brai
 
 Of chief interest for them is the size of the Portland coverage; Corvallis only has 6 Fire Management Areas, while Portland has 30 FMAs.  As their method relied on trying various run orders, it was effectively `O(n!)` and wouldn't scale to 30 FMAs; this provides them with a data set on which they could try new ideas to streamline their work.
 
-The simulator they used for their paper was built for them by a company called Coelo Company and Design.  Essentially it would need to take some parameters (to be worked out, but would likely include information on stations, engines, trucks, firefighters, and incidents) and return statistics surrounding times of arrival around Portland for some simulated incidents.
+The simulator they used for their paper was built for them by a company called [Coelo Company of Design](http://coelo.com/).  Essentially it would need to take some parameters (to be worked out, but would likely include information on stations, engines, trucks, firefighters, and incidents) and return statistics surrounding times of arrival around Portland for some simulated incidents.
 
 It is not absolutely necessary that we complete this simulator for them by presentation day, but if we did we might be able to parlay it into some cool map visualizations to show what we'd done.
 
