@@ -14,8 +14,11 @@ Wednesday, December 21st, 2016
   * do the access stuff (getting into places with ladders)
 * respond to 70-80k calls a year
 * typical metrics:
-  * response time
+  * turnout time = time from call received to vehicle leaving
+  * response time = turnout time + travel time
+  * total response time = time from call received to leaving the incident
   * unit availability
+  * broken down by fire v. high-priority (Code 1) medical
 * mostly medical dispatches
   * 70-80% of calls
   * most are non-critical (service call)
