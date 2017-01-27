@@ -84,7 +84,7 @@ Values: 1 - 10 (2 - 4, almost always 2 in practice; probably not useful)
 
 Type: integer
 
-Description: ID for description of aid relationship with external units/district
+Description: ID for description of aid relationship with external agencies
 
 Values: 0 - 2
 
@@ -228,7 +228,7 @@ Values: 0 - 9
 
 ### mutualaid table
 
-Description: Gives definitions for the type of aid given to or received from external sources.
+Description: Gives definitions for the type of aid given to or received from external agencies.
 
 #### mutualaid_id (primary key)
 
