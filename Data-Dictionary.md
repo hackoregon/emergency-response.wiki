@@ -60,6 +60,8 @@ Description: The time at which the responder achieves the stage of an incident.
 
 Values: E.g. `2014-09-22 08:33:03`
 
+~~
+
 ### incident table
 
 Description: Location, time, responder, and nature information about each incident.
@@ -194,6 +196,8 @@ Type: integer
 
 Description: ID for the description of the type of incident found by responders.
 
+~~
+
 ### alarmlevel table
 
 Description: Information on the definitions of various alarm levels (not likely useful).
@@ -219,6 +223,8 @@ Type: character varying (1)
 Description: 
 
 Values: 0 - 9
+
+~~
 
 ### mutualaid table
 
@@ -253,6 +259,8 @@ Type: character varying (3)
 Description: 
 
 Values: `N`, 3, 1
+
+~~
 
 ### typenaturecode table
 
@@ -295,6 +303,8 @@ Type: character varying (4)
 Description: 
 
 Values: E.g. `-25`
+
+~~
 
 ### incsitfound table
 
@@ -352,6 +362,8 @@ Description:
 
 Values: 3-digit numbers, `UUU`
 
+~~
+
 ### incsitfoundsub table
 
 Description: Information on a mid-level subgrouping of incident types.
@@ -384,6 +396,8 @@ Description:
 
 Values: 0
 
+~~
+
 ### incsitfoundclass table
 
 Description: Information on the highest-level grouping of incident types.
@@ -409,6 +423,8 @@ Type: integer
 Description:
 
 Values: 0
+
+~~
 
 ### responder table
 
@@ -441,6 +457,8 @@ Type: integer
 Description: (Code to Scene) The urgency with which the responder traveled to the incident.
 
 Values: 1 (no lights/sirens, but with haste), 3 (lights/sirens), null (at traffic speed)
+
+~~
 
 ### responderunit table
 
@@ -504,6 +522,8 @@ Description:
 
 Values: E.g. `HC121`
 
+~~
+
 ### station table
 
 Description: Information on the stations of PF&R.
@@ -521,6 +541,8 @@ Type: character varying (50)
 Description: A brief code only sometimes more descriptive than an integer.
 
 Values: 1 - 45, `C103`
+
+~~
 
 ### agency table
 
@@ -547,6 +569,8 @@ Type: character varying (4)
 Description: 
 
 Values: 4-digit numbers
+
+~~
 
 ### timedesc table
 
