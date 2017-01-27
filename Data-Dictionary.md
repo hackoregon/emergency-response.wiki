@@ -4,6 +4,22 @@ A description of the data contained in the schema received from PF&R.
 
 **Source:** PF&R Access database uploaded to the team Google Drive (for now)
 
+## Schema
+
+* [[incident|Data-Dictionary#incident-table]]
+  * inctimes
+    * responder
+      * responderunit
+        * station
+        * agency
+    * timedesc
+  * alarmlevel
+  * mutualaid
+  * typenaturecode
+  * incsitfound
+    * incsitfoundsub
+      * incsitfoundclass
+
 ## Data
 
 ### incident table
