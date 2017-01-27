@@ -8,7 +8,7 @@ Hack Oregon 2016 Winter Season
 
 [[Product Statements|Product-Statements]]
 
-[[Data Dictionary|Portland-Fire-&-Rescue-Data-Dictionary]]
+[[Data Dictionary|Data-Dictionary]]
 
 [[Meeting Notes|Meeting-Notes]]
 
