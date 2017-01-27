@@ -6,150 +6,570 @@ A description of the data contained in the schema received from PF&R.
 
 ## Schema
 
-* [[incident|Data-Dictionary#incident-table]]
-  * inctimes
-    * responder
-      * responderunit
-        * station
-        * agency
-    * timedesc
-  * alarmlevel
-  * mutualaid
-  * typenaturecode
-  * incsitfound
-    * incsitfoundsub
-      * incsitfoundclass
+What follows is a hierarchy of the tables in the `fire` schema.  For one table to be a child of another implies that the child adds context to a value in a column of the parent.  It follows that the primary key(s) of the child acts as a foreign key in the parent.
+
+* [[inctimes|Data-Dictionary#inctimes-table]]
+  * [[incident|Data-Dictionary#incident-table]]
+    * [[alarmlevel|Data-Dictionary#alarmlevel-table]]
+    * [[mutualaid|Data-Dictionary#mutualaid-table]]
+    * [[typenaturecode|Data-Dictionary#typenaturecode-table]]
+    * [[incsitfound|Data-Dictionary#incsitfound-table]]
+      * [[incsitfoundsub|Data-Dictionary#incsitfoundsub-table]]
+        * [[incsitfoundclass|Data-Dictionary#incsitfoundclass-table]]
+  * [[responder|Data-Dictionary#responder-table]]
+    * [[responderunit|Data-Dictionary#responderunit-table]]
+      * [[station|Data-Dictionary#station-table]]
+      * [[agency|Data-Dictionary#agency-table]]
+  * [[timedesc|Data-Dictionary#timedesc-table]]
 
 ## Data
 
+### inctimes table
+
+Description: Logs of times at which a particular responder achieves a particular stage of an incident.
+
+#### inctimes_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the timestamp.
+
+#### incident_ID (foreign key to [[incident|Data-Dictionary#incident-table]])
+
+Type: integer
+
+Description: ID for the incident to which the timestamp relates.
+
+#### responder_id (foreign key to [[responder|Data-Dictionary#responder-table]])
+
+Type: integer
+
+Description: ID for the responder to which the timestamp relates (null is for BOEC).
+
+#### timedesc_id (foreign key to [[timedesc|Data-Dictionary#timedesc-table]])
+
+Type: integer
+
+Description: ID for the stage of the incident to which the timestamp relates.
+
+#### realtime
+
+Type: timestamp without time zone
+
+Description: The time at which the responder achieves the stage of an incident.
+
+Values: E.g. `2014-09-22 08:33:03`
+
 ### incident table
+
+Description: Location, time, responder, and nature information about each incident.
 
 #### incident_id (primary key)
 
-type: integer
+Type: integer
 
-description: A unique ID for the incident.
+Description: A unique ID for the incident.
 
-#### alarmlevel_id (foreign key to alarmlevel)
+#### alarmlevel_id (foreign key to [[alarmlevel|Data-Dictionary#alarmlevel-table]])
 
-type: integer
+Type: integer
 
-description: Urgency of the incident (9 is least urgent)
+Description: Urgency of the incident
 
-values: 0 - 9
+Values: 1 - 10 (2 - 4, almost always 2 in practice; probably not useful)
 
-#### mutualaid_id (foreign key to mutualaid)
+#### mutualaid_id (foreign key to [[mutualaid|Data-Dictionary#mutualaid-table]])
 
-type: integer
+Type: integer
 
-description: ID for description of aid relationship with external units/district
+Description: ID for description of aid relationship with external units/district
 
-values: 0 - 2
+Values: 0 - 2
 
 #### fmarespcomp
 
-type: character varying (6)
+Type: character varying (6)
 
-description: Label for the responsible Fire Management Area (FMA).
+Description: Label for the responsible Fire Management Area (FMA).
 
-values: various numbers, `OF`, `XXXX`, `UNK`, `N/A`
+Values: various numbers, `OF`, `XXXX`, `UNK`, `N/A`
 
 #### fireblock
 
-type: character varying (6)
+Type: character varying (6)
 
-description: Label for the block on which the incident took place.
+Description: Label for the block on which the incident took place.
 
-values: mostly 4-digit numbers, some with added letters, `RO`, `PDX`, etc.
+Values: mostly 4-digit numbers, some with added letters, `RO`, `PDX`, etc.
 
 #### neighborassoc
 
-type: character varying (18)
+Type: character varying (18)
 
-description: An abbreviation of the neighborhood in which the incident took place.
+Description: An abbreviation of the neighborhood in which the incident took place.
 
-values: Mostly 5-letter abbreviations, `UNKNOWN`, `XXXXX`, `NONE`
+Values: Mostly 5-letter abbreviations, `UNKNOWN`, `XXXXX`, `NONE`
 
 #### censustract
 
-type: character varying (6)
+Type: character varying (6)
 
-description: A label for the census tract in which the incident took place.
+Description: A label for the census tract in which the incident took place.
 
-values: 2- to 5-digit numbers
+Values: 2- to 5-digit numbers
 
 #### quad
 
-type: character varying (2)
+Type: character varying (2)
 
-description: The quadrant of Portland in which the incident took place.
+Description: The quadrant of Portland in which the incident took place.
 
-values: `N`, `S`, `E`, `W`, `NE`, `NW`, `SE`, `SW`, null
+Values: `N`, `S`, `E`, `W`, `NE`, `NW`, `SE`, `SW`, null
 
 #### streetname
 
-type: character varying (30)
+Type: character varying (30)
 
-description: Name of the street on which the incident took place.
+Description: Name of the street on which the incident took place.
 
-values: null, `BURNSIDE`, `DIVISION`, `STARK`
+Values: null, `BURNSIDE`, `DIVISION`, `STARK`
 
 #### streettype
 
-type: character varying (4)
+Type: character varying (4)
 
-description: Type of street on which the incident took place.
+Description: Type of street on which the incident took place.
 
-values: `AV`, `ST`, `BLVD`
+Values: `AV`, `ST`, `BLVD`
 
 #### quad2, streetname2, streettype2
 
-description: same as quad, streetname, and streettype.
+Description: same as quad, streetname, and streettype.
 
 #### county
 
-type: character varying (30)
+Type: character varying (30)
 
-description: County in which the incident took place.
+Description: County in which the incident took place.
 
 #### city
 
-type: character varying (30)
+Type: character varying (30)
 
-description: City in which the incident took place.
+Description: City in which the incident took place.
 
 #### state
 
-type: character varying (2)
+Type: character varying (2)
 
-description: State in which the incident took place.
+Description: State in which the incident took place.
 
-values: `OR`, null, `WA`
+Values: `OR`, null, `WA`
 
 #### zip
 
-type: character varying (9)
+Type: character varying (9)
 
-description: Zip code in which the incident took place.
+Description: Zip code in which the incident took place.
 
-values: 5-digit zip codes, null, `999999999`
+Values: 5-digit zip codes, null, `999999999`
 
 #### incdate
 
-type: date
+Type: date
 
-description: The date on which the incident was received/initiated.
+Description: The date on which the incident was received/initiated.
 
-values: E.g. `2015-07-02`
+Values: E.g. `2015-07-02`
 
-#### typenaturecode_id (foreign key to typenaturecode)
+#### typenaturecode_id (foreign key to [[typenaturecode|Data-Dictionary#typenaturecode-table]])
 
-type: integer
+Type: integer
 
-description: ID for the description and category of the reported nature or type of incident.
+Description: ID for the description and category of the reported nature or type of incident.
 
-#### incsitfoundprim_id (foreign key to incsitfound)
+#### incsitfoundprm_id (foreign key to [[incsitfound|Data-Dictionary#incsitfound-table]])
 
-type: integer
+Type: integer
 
-description: ID for the description of the type of incident found by responders.
+Description: ID for the description of the type of incident found by responders.
+
+### alarmlevel table
+
+Description: Information on the definitions of various alarm levels (not likely useful).
+
+#### alarmlevel_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the alarm level.
+
+#### description
+
+Type: character varying (50)
+
+Description: Seems like it was supposed to be a description of the urgency of the incident.
+
+Values: 0 - 9
+
+#### id_911
+
+Type: character varying (1)
+
+Description: 
+
+Values: 0 - 9
+
+### mutualaid table
+
+Description: Gives definitions for the type of aid given to or received from external sources.
+
+#### mutualaid_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the type of aid.
+
+#### description
+
+Type: character varying (50)
+
+Description: What type of aid took place from PF&R's perspective.
+
+Values: `NO MUTUAL AID`, `MUTUAL AID GIVEN`, `MUTUAL AID RECEIVED`
+
+#### inactive
+
+Type: integer
+
+Description: An empty field.
+
+Values: null
+
+#### nfirs
+
+Type: character varying (3)
+
+Description: 
+
+Values: `N`, 3, 1
+
+### typenaturecode table
+
+Description: An account of the nearly 500 types of incidents that can be dispatched to PF&R.
+
+#### typenaturecode_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the type of incident.
+
+#### description
+
+Type: character varying (50)
+
+Description: A description of the incident type.
+
+Values: E.g. `APARTMENT/MULT DWELLING FIRE`
+
+#### id_911
+
+Type: character varying (8)
+
+Description: 
+
+Values: `AFIRE`
+
+#### category
+
+Type: integer
+
+Description: 
+
+Values: 0 - 15
+
+#### nemsis
+
+Type: character varying (4)
+
+Description: 
+
+Values: E.g. `-25`
+
+### incsitfound table
+
+Description: Information about the nature of an incident as reported by the responders.
+
+#### incsitfound_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the incident type.
+
+#### incsitfoundsub_id (foreign key to [[incsitfoundsub|Data-Dictionary#incsitfoundsub-table]])
+
+Type: integer
+
+Description: ID of the sub type of the incident type.
+
+#### description
+
+Type: character varying (50)
+
+Description: A description of the incident type.
+
+Values: E.g. `BUILDING FIRE`
+
+#### statecode
+
+Type: character varying (3)
+
+Description: 
+
+Values: 3-digit numbers, null
+
+#### sortorder
+
+Type: integer
+
+Description: 
+
+Values: 0 - 12, 100
+
+#### inactive
+
+Type: integer
+
+Description: 
+
+Values: 0, 1, null
+
+#### nfirs
+
+Type: character varying (3)
+
+Description: 
+
+Values: 3-digit numbers, `UUU`
+
+### incsitfoundsub table
+
+Description: Information on a mid-level subgrouping of incident types.
+
+#### incsitfoundsub_id (primary key)
+
+Type: integer
+
+Description: A unique ID for each incident sub-type.
+
+#### incsitfoundclass_id (foreign key to [[incsitfoundclass|Data-Dictionary#incsitfoundclass-table]])
+
+Type: integer
+
+Description: ID of the class of incident sub-type.
+
+#### description
+
+Type: character varying (50)
+
+Description: A description of the incident sub-type.
+
+Values: E.g. `STRUCTURE FIRE`
+
+#### sortorder
+
+Type: integer
+
+Description: 
+
+Values: 0
+
+### incsitfoundclass table
+
+Description: Information on the highest-level grouping of incident types.
+
+#### incsitfoundclass_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the incident type class.
+
+#### description
+
+Type: character varying (50)
+
+Description: A description of the class of incident types.
+
+Values: E.g. `FIRE/EXPLOSION`
+
+#### sortorder
+
+Type: integer
+
+Description:
+
+Values: 0
+
+### responder table
+
+Description: Information about the responders, their incident order, and the urgency with which they responded.
+
+#### incident_id (primary key, foreign key to [[inctimes|Data-Dictionary#inctimes-table]])
+
+Type: integer
+
+Description: A unique ID for the incident.
+
+#### responder_id (primary key)
+
+Type: integer
+
+Description: The order in which the responder arrived to the incident.
+
+Values: positive integers
+
+#### responderunit_id (foreign key to [[responderunit|Data-Dictionary#responderunit-table]])
+
+Type: integer
+
+Description: ID for the description of the responder.
+
+#### codetosc
+
+Type: integer
+
+Description: (Code to Scene) The urgency with which the responder traveled to the incident.
+
+Values: 1 (no lights/sirens, but with haste), 3 (lights/sirens), null (at traffic speed)
+
+### responderunit table
+
+Description: Information on the types of responders available.
+
+#### responderunit_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the responder unit.
+
+#### description
+
+Type: character varying (50)
+
+Description: A brief label for the responder unit.  [link to Mark's document]
+
+Values: E.g. `AU40`
+
+#### id_911
+
+Type: character varying (6)
+
+Description: 
+
+Values: E.g. `AU40`
+
+#### station_id (foreign key to [[station|Data-Dictionary#station-table]])
+
+Type: integer
+
+Description: ID for the station that serves as the unit's home base.
+
+#### translateto
+
+Type: character varying (50)
+
+Description: 
+
+Values: `E40`
+
+#### agency_id (foreign key to [[agency|Data-Dictionary#agency-table]])
+
+Type: integer
+
+Description: ID for the agency to which the unit belongs.
+
+#### process
+
+Type: integer
+
+Description: 
+
+Values: 0, 1, null
+
+#### versaterm
+
+Type: character varying (10)
+
+Description: 
+
+Values: E.g. `HC121`
+
+### station table
+
+Description: Information on the stations of PF&R.
+
+#### station_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the station.
+
+#### description
+
+Type: character varying (50)
+
+Description: A brief code only sometimes more descriptive than an integer.
+
+Values: 1 - 45, `C103`
+
+### agency table
+
+Description: Informations on the agencies that could respond to an incident.
+
+#### agency_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the agency.
+
+#### description
+
+Type: character varying (50)
+
+Description: The agency's name.
+
+Values: `PORTLAND FIRE & RESCUE`
+
+#### statecode
+
+Type: character varying (4)
+
+Description: 
+
+Values: 4-digit numbers
+
+### timedesc table
+
+Description: Information about the stages of an incident that have times logged.
+
+#### timedesc_id (primary key)
+
+Type: integer
+
+Description: A unique ID for the stage.
+
+####: description
+
+Type: character varying (50)
+
+Description: A name for the stage.
+
+Values: E.g. `Dispatched`
+
+#### id_911
+
+Type: character varying (6)
+
+Description:
+
+Values: `DISP`
