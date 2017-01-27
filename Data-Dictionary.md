@@ -44,7 +44,7 @@ Description: ID for the incident to which the timestamp relates.
 
 Type: integer
 
-Description: ID for the responder to which the timestamp relates (null is for BOEC).
+Description: ID for the responder to which the timestamp relates (null is for the Bureau of Emergency Communications, or BOEC).
 
 #### timedesc_id (foreign key to [[timedesc|Data-Dictionary#timedesc-table]])
 
