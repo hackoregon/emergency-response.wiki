@@ -440,7 +440,7 @@ Description: A unique ID for the incident.
 
 Type: integer
 
-Description: The order in which the responder arrived to the incident.
+Description: The order in which the responder arrived to the incident.  May not be consistently so.
 
 Values: positive integers
 
