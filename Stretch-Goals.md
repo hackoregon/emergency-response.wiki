@@ -1,0 +1,3 @@
+* From Issue #9, "PF&R expressed interest in an analysis of how resource allocation and service quality fluctuate, both over time and geographically." 
+* Issue #2: Define input and output parameters for simulator
+* ...
