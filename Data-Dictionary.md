@@ -597,3 +597,56 @@ Type: character varying (6)
 Description:
 
 Values: `DISP`
+
+
+### Fire Blocks
+
+Description: Logs of times at which a particular responder achieves a particular stage of an incident.
+
+#### FID (primary key)
+
+Type: integer
+
+Description: A unique ID for each row. "FID" is technically a relic from the table's previous state as a shapefile. 
+
+#### Shape
+
+Type: Shape?
+
+Description: Holds the geometry information. 
+
+Values: Mostly 4 digit numbers. Some have a suffix (e.g. 0264R)
+
+#### FMA (foreign key to [[FMA|Data-Dictionary#incident-table]])
+
+Type: integer
+
+Description: The code for a Fire Management Area
+
+Values: Mostly 4 digit numbers. Some have a suffix (e.g. 0264R)
+
+#### JURISDICT 
+
+Type: string
+
+Description: Jurisdiction. Not sure exactly what this is. Those with the RP make up the majority of Portland. RX's are in the river or near airport. RA covers the airport. 
+
+Values: RX, RP, RG, RA
+
+#### DIST_GROUP
+
+Type: string
+
+Description:  District Group. Also not positive what this is. FP is all of Portland (except the PDX). FG are the fireblocks that cross into Gresham. FA are fireblocks covering the PDX). 
+
+Values: FA, FG, FP
+
+#### Notes
+
+Type: string 
+
+Description: The fire engine run order for each fire block. Engine number separated by a single space. 
+
+Values: E.g. `31 73 74 71 72 7 30 75 29 76 2 11 19 149 12 25 9 28 13`
+
+~~
