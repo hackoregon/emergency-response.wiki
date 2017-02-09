@@ -598,7 +598,7 @@ Description:
 
 Values: `DISP`
 
-~~~
+~~
 
 ### Fire Blocks
 
@@ -650,4 +650,3 @@ Description: The fire engine run order for each fire block. Engine number separa
 
 Values: E.g. `31 73 74 71 72 7 30 75 29 76 2 11 19 149 12 25 9 28 13`
 
-~~
