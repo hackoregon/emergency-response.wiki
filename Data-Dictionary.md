@@ -650,3 +650,43 @@ Description: The fire engine run order for each fire block. Engine number separa
 
 Values: E.g. `31 73 74 71 72 7 30 75 29 76 2 11 19 149 12 25 9 28 13`
 
+~~
+
+### fcb_proportion 
+
+Description: Lookup table of all census block group to fire block intersections, and corresponding overlap ratios.
+
+#### c_block
+
+Type: character varying (12)
+
+Description: GEOIDs for corresponding census block group of the intersection
+
+Values: E.g. '410050201001', '410050203032', '410050203041'
+
+
+#### fire_block
+
+Type: numeric(10,0)
+
+Description: corresponding fire block number of the intersection
+
+Values: E.g. 205, 206, 355, 470
+
+#### overlap_cbg
+
+Type: double precision
+
+Description: ratio of the area of the intersection to the area of the corresponding total census block group
+
+Values: E.g. 0.00233701646799795, 0.214993979567242, 3.03812277270939e-06
+
+#### overlap_fb
+
+Type: double precision
+
+Description: ratio of the area of the intersection divided by the area of the corresponding total fire block group
+
+Values: E.g. 0.0110861186003617, 1, 0.15531391574072
+
+
