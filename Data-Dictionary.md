@@ -654,7 +654,7 @@ Values: E.g. `31 73 74 71 72 7 30 75 29 76 2 11 19 149 12 25 9 28 13`
 
 ### fcb_proportion 
 
-Description: Lookup table of all census block group to fire block intersections, and corresponding overlap ratios.
+Description: Lookup table of all census block group to fire block intersections, and corresponding overlap ratios. Can be used to convert census block group metrics to fire blocks by using weighted average by area.
 
 #### c_block
 
@@ -693,7 +693,7 @@ Values: E.g. 0.0110861186003617, 1, 0.15531391574072
 
 ### fmac_proportion 
 
-Description: Lookup table of all census block group to fire management are intersections, and corresponding overlap ratios.
+Description: Lookup table of all census block group to fire management are intersections, and corresponding overlap ratios. Can be used to convert census block group metrics to fire management areas by using weighted average by area.
 
 #### c_block
 
