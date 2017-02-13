@@ -689,4 +689,41 @@ Description: ratio of the area of the intersection divided by the area of the co
 
 Values: E.g. 0.0110861186003617, 1, 0.15531391574072
 
+~~
 
+### fmac_proportion 
+
+Description: Lookup table of all census block group to fire management are intersections, and corresponding overlap ratios.
+
+#### c_block
+
+Type: character varying (12)
+
+Description: GEOIDs for corresponding census block group of the intersection
+
+Values: E.g. '410050201001', '410050203032', '410050203041'
+
+
+#### fma
+
+Type: character varying (2)
+
+Description: corresponding fire management area of the intersection
+
+Values: 1-31
+
+#### overlap_cbg
+
+Type: double precision
+
+Description: ratio of the area of the intersection to the area of the corresponding total census block group
+
+Values: E.g. 0.00233701646799795, 0.214993979567242, 3.03812277270939e-06, 1
+
+#### overlap_fmac
+
+Type: double precision
+
+Description: ratio of the area of the intersection divided by the area of the corresponding total fma
+
+Values: E.g. 0.0652354415462964, 0.577474558356363, 0.000152756087330549
