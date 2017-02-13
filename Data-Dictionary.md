@@ -660,7 +660,7 @@ Description: Lookup table of all census block group to fire block intersections,
 
 Type: character varying (12)
 
-Description: GEOIDs for corresponding census block group of the intersection
+Description: [GEOID](https://www.census.gov/geo/reference/geoidentifiers.html) for corresponding census block group of the intersection
 
 Values: E.g. '410050201001', '410050203032', '410050203041'
 
@@ -699,7 +699,7 @@ Description: Lookup table of all census block group to fire management are inter
 
 Type: character varying (12)
 
-Description: GEOIDs for corresponding census block group of the intersection
+Description: [GEOID](https://www.census.gov/geo/reference/geoidentifiers.html) for corresponding census block group of the intersection
 
 Values: E.g. '410050201001', '410050203032', '410050203041'
 
