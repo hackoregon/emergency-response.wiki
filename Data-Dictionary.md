@@ -739,26 +739,26 @@ Description: ACS census block group data on HOUSEHOLD INCOME IN THE PAST 12 MONT
 
 Type: character varying (21)
 
-Description: 
+Description: Long form FIPS GEOID of census block group (includes country)
 
-Values: E.g. 
+Values: E.g. 1500000US410510001001
 
 
 #### id2
 
 Type: character varying (12)
 
-Description: fire block group GEOID 
+Description: census block group GEOID (standard abbreviated form)
 
-Values: E.g.
+Values: E.g. 410510001001
 
 #### geography
 
 Type: character varying (60)
 
-Description: 
+Description: description of block group #, census tract #, county, and state of the geography
 
-Values: 
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
 
 #### estimate_total
 
@@ -766,7 +766,7 @@ Type: integer
 
 Description: number of households in the block group sample
 
-Values: 
+Values: E.g 501
 
 #### total_less_than_10000, total_10000_to_14999, total_15000_to_19999, etc.
 
@@ -774,8 +774,171 @@ Type: integer
 
 Description: number of households in each yearly income bucket
 
-Values: 
+Values: E.g 501
 
 ~~ 
 
+### census_household_language table
 
+Description: ACS census block group data on HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS (Table [B16002](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B16002&prodType=table)), 27 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### estimate_total
+
+Type: integer
+
+Description: number of households in the block group sample
+
+Values: E.g 501
+
+#### english_only, spanish _total, spanish_lesh, spanish_notlesh, etc. 
+
+Type: integer
+
+Description: number of households for each language group classification **(note: lesh = limited english speaking household, notlesh = not a limited english speaking household.**
+
+Values: E.g 501
+
+~~
+
+### census_households_65plus table
+
+Description: ACS census block group data on HOUSEHOLDS BY PRESENCE OF PEOPLE 65 YEARS AND OVER, HOUSEHOLD SIZE AND HOUSEHOLD TYPE ([Table B11007](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B11007&prodType=table)), 17 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### totals
+
+Type: integer
+
+Description: number of households in the block group sample
+
+Values: E.g 501
+
+#### oneplus_people_65plus
+
+Type: integer
+
+Description: Households with one or more people 65 years and over
+
+Values: E.g 501
+
+#### one_or_more_people_65plus_1_person
+
+Type: integer
+
+Description: Households with one or more people 65 years and over, 1-person household
+
+Values: E.g 501
+
+#### oneplus_people_65plus_2plus_person
+
+Type: integer
+
+Description: Households with one or more people 65 years and over, 2-or-more-person household
+
+Values: E.g 501
+
+#### oneplus_people_65plus_2plus_person_family
+
+Type: integer
+
+Description: Households with one or more people 65 years and over, 2-or-more-person household, family household
+
+Values: E.g 501
+
+#### oneplus_people_65plus_2plus_person_nonfamily
+
+Type: integer
+
+Description: Households with one or more people 65 years and over, 2-or-more-person household, non-family household
+
+Values: E.g 501
+
+#### no_people_65plus
+
+Type: integer
+
+Description: Households with no people 65 years and over
+
+Values: E.g 501
+
+#### no_people_65plus_1_person
+
+Type: integer
+
+Description: Households with no people 65 years and over, 1-person households
+
+Values: E.g 501
+
+#### no_people_65plus_2plus_person
+
+Type: integer
+
+Description: Households with no people 65 years and over, 2-or-more-person household
+
+Values: E.g 501
+
+#### no_people_65plus_2plus_person_family
+
+Type: integer
+
+Description: Households with no people 65 years and over, 2-or-more-person household, family households
+
+Values: E.g 501
+
+
+#### no_people_65plus_2plus_person_nonfamily
+
+Type: integer
+
+Description: Households with no people 65 years and over, 2-or-more-person household, non-family households
+
+Values: E.g 501
