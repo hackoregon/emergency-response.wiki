@@ -22,6 +22,7 @@ What follows is a hierarchy of the tables in the `fire` schema.  For one table t
       * [[agency|Data-Dictionary#agency-table]]
   * [[timedesc|Data-Dictionary#timedesc-table]]
 
+
 ## Data
 
 ### inctimes table
@@ -727,3 +728,54 @@ Type: double precision
 Description: ratio of the area of the intersection divided by the area of the corresponding total fma
 
 Values: E.g. 0.0652354415462964, 0.577474558356363, 0.000152756087330549
+
+~~ 
+
+### census_household_income table
+
+Description: ACS census block group data on HOUSEHOLD INCOME IN THE PAST 12 MONTHS (IN 2015 INFLATION-ADJUSTED DOLLARS) (Table B19001), 20 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: 
+
+Values: E.g. 
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: fire block group GEOID 
+
+Values: E.g.
+
+#### geography
+
+Type: character varying (60)
+
+Description: 
+
+Values: 
+
+#### estimate_total
+
+Type: integer
+
+Description: number of households in the block group sample
+
+Values: 
+
+#### total_less_than_10000, total_10000_to_14999, total_15000_to_19999, etc.
+
+Type: integer
+
+Description: number of households in each yearly income bucket
+
+Values: 
+
+~~ 
+
+
