@@ -733,7 +733,7 @@ Values: E.g. 0.0652354415462964, 0.577474558356363, 0.000152756087330549
 
 ### census_household_income table
 
-Description: ACS census block group data on HOUSEHOLD INCOME IN THE PAST 12 MONTHS (IN 2015 INFLATION-ADJUSTED DOLLARS) (Table B19001), 20 columns
+Description: ACS census block group data on HOUSEHOLD INCOME IN THE PAST 12 MONTHS (IN 2015 INFLATION-ADJUSTED DOLLARS) (Table [B19001](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_05_EST_B19001&prodType=table)), 20 columns
 
 #### id
 
