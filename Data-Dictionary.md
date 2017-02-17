@@ -942,3 +942,106 @@ Type: integer
 Description: Households with no people 65 years and over, 2-or-more-person household, non-family households
 
 Values: E.g 501
+
+~~
+
+### census_housing_tenure table
+
+Description: ACS census block group data on housing unit TENURE ([Table B25003])(https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B25003&prodType=table), 6 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### estimate_total_households
+
+Type: integer
+
+Description: number of housing units in census block group sample
+
+Values: E.g 501
+
+#### estimate_total_owner_occupied
+
+Type: integer
+
+Description: number of owner-occupied housing units
+
+Values: E.g 501
+
+#### estimate_total_renter_occupied
+
+Type: integer
+
+Description: number of renter-occupied housing units
+
+Values: E.g 501
+
+~~
+
+### census_housing_tenure table
+
+Description: ACS census block group data on housing unit TENURE ([TABLE B19013])(https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B19013&prodType=table), 4 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### estimate_total_households
+
+Type: integer
+
+Description: number of housing units in census block group sample
+
+Values: E.g 501
+
+#### estimate_median_household_income
+
+Type: integer
+
+Description: median household income for the census block group
+
+Values: E.g 501
+
