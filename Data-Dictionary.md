@@ -815,7 +815,7 @@ Values: E.g 501
 
 ### census_household_language table
 
-Description: ACS census block group data on HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS (Table [B16002](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B16002&prodType=table)), 27 columns
+Description: ACS census block group data on HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS (Table [B16002](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B16002&prodType=table)), 17 columns
 
 #### id
 
@@ -862,7 +862,7 @@ Values: E.g 501
 
 ### census_households_65plus table
 
-Description: ACS census block group data on HOUSEHOLDS BY PRESENCE OF PEOPLE 65 YEARS AND OVER, HOUSEHOLD SIZE AND HOUSEHOLD TYPE ([Table B11007](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B11007&prodType=table)), 17 columns
+Description: ACS census block group data on HOUSEHOLDS BY PRESENCE OF PEOPLE 65 YEARS AND OVER, HOUSEHOLD SIZE AND HOUSEHOLD TYPE ([Table B11007](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B11007&prodType=table)), 14 columns
 
 #### id
 
