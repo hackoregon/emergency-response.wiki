@@ -23,6 +23,15 @@ What follows is a hierarchy of the tables in the `fire` schema.  For one table t
   * [[timedesc|Data-Dictionary#timedesc-table]]
 
 
+* [[fblocks|Data-Dictionary#fblocks-table]]
+* [[fma_shapes|Data-Dictionary#fma_shapes-table]]
+
+* [[census_household_income|Data-Dictionary#census_household_income-table]]
+* [[census_household_language|Data-Dictionary#census_household_language-table]]
+* [[census_households_65plus|Data-Dictionary#census_households_65plus-table]]
+* [[census_housing_tenure|Data-Dictionary#census_housing_tenure-table]]
+
+
 ## Data
 
 ### inctimes table
@@ -601,9 +610,9 @@ Values: `DISP`
 
 ~~
 
-### Fire Blocks 
+### fblocks table
 
-Description: Logs of times at which a particular responder achieves a particular stage of an incident.
+Description: fire block shapes and attributes
 
 #### FID (primary key)
 
@@ -625,7 +634,7 @@ Type: integer
 
 Description: The code for a Fire Management Area
 
-Values: Mostly 4 digit numbers. Some have a suffix (e.g. 0264R)
+Values: 2 digit numbers 01-31 
 
 #### JURISDICT 
 
@@ -653,6 +662,29 @@ Values: E.g. `31 73 74 71 72 7 30 75 29 76 2 11 19 149 12 25 9 28 13`
 
 ~~
 
+### fma_shapes table
+
+Description: fire management area shapefiles
+
+#### fma (primary key)
+
+Type: integer
+
+Description: Type: integer
+
+Description: The code for a Fire Management Area
+
+Values: 2 digit numbers 01-31 
+
+#### geom
+
+Type: Shapefile
+
+Description: Holds the geometry information. 
+
+Values: polygon data type
+
+~~
 ### fcb_proportion table
 
 Description: Lookup table of all census block group to fire block intersections, and corresponding overlap ratios. Can be used to convert census block group metrics to fire blocks by using weighted average by area.
