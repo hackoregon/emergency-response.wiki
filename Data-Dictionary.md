@@ -947,7 +947,7 @@ Values: E.g 501
 
 ### census_housing_tenure table
 
-Description: ACS census block group data on housing unit TENURE ([Table B25003])(https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B25003&prodType=table), 6 columns
+Description: ACS census block group data on housing unit TENURE ([Table B25003](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B25003&prodType=table)), 6 columns
 
 #### id
 
@@ -1000,9 +1000,9 @@ Values: E.g 501
 
 ~~
 
-### census_housing_tenure table
+### census_household_median_income table
 
-Description: ACS census block group data on housing unit TENURE ([TABLE B19013])(https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B19013&prodType=table), 4 columns
+Description: ACS census block group data on MEDIAN HOUSEHOLD INCOME IN THE PAST 12 MONTHS (IN 2015 INFLATION-ADJUSTED DOLLARS) ([TABLE B19013](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B19013&prodType=table)), 4 columns
 
 #### id
 
@@ -1045,3 +1045,98 @@ Description: median household income for the census block group
 
 Values: E.g 501
 
+~~
+
+### census_race table
+
+Description: ACS census block group data on RACE ([TABLE B02001](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B02001&prodType=table)), 13 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: total number of individuals in census block group sample
+
+Values: E.g 501
+
+#### white_alone, black_alone, american_indian_alaska_native_alone, asian_alone, etc.
+
+Type: integer
+
+Description: number of individuals within each race classification in census block group sample
+
+Values: E.g 501
+
+~~
+
+### census_total_population table
+
+Description: ACS census block group data on TOTAL POPULATION ([TABLE B01003](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_15_5YR_B01003&prodType=table)), 4 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: total number of individuals in census block group sample
+
+Values: E.g 501
+
+#### estimate_total
+
+Type: integer
+
+Description: total number of individuals in census block group sample
+
+Values: E.g 501
+
+~~
