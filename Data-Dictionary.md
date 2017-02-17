@@ -30,6 +30,9 @@ What follows is a hierarchy of the tables in the `fire` schema.  For one table t
 * [[census_household_language|Data-Dictionary#census_household_language-table]]
 * [[census_households_65plus|Data-Dictionary#census_households_65plus-table]]
 * [[census_housing_tenure|Data-Dictionary#census_housing_tenure-table]]
+* [[census_median_household_income|Data-Dictionary#census_median_household_income-table]]
+* [[census_race|Data-Dictionary#census_race-table]]
+* [[census_total_population|Data-Dictionary#census_total_population]]
 
 
 ## Data
