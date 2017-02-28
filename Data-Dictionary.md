@@ -773,7 +773,7 @@ Values: E.g. 0.0652354415462964, 0.577474558356363, 0.000152756087330549
 
 ~~ 
 
-### census_educational_attainment
+### census_educational_attainment table
 
 Description: ACS census block group data on EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER (Table [B15003](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B15003#main_content)), 28 columns
 
@@ -820,7 +820,7 @@ Values: E.g 501
 
 ~~ 
 
-### census_food_stamps
+### census_food_stamps table
 
 Description: ACS census block group data on RECEIPT OF FOOD STAMPS/SNAP IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR HOUSEHOLDS (Table [B22010](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B22010#main_content)), 10 columns
 
@@ -907,7 +907,7 @@ Values: E.g 501
 
 ~~ 
 
-### census_geographical_mobility
+### census_geographical_mobility table
 
 Description: ACS census block group data on GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES (Population 1 year and over living in a Metropolitan Statistical Area in the United States)  (Table [B07201](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B07201#main_content)), 17 columns
 
