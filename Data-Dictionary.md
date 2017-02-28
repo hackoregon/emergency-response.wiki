@@ -1319,7 +1319,7 @@ Values: E.g 501
 
 ### census_poverty_status_individuals table
 
-Description: ACS census block group data on POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT ([TABLE B17021](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B17021#main_content)), 5 columns
+Description: ACS census block group data on POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT ([TABLE B17021](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B17021#main_content)), 6 columns
 
 #### id
 
@@ -1346,11 +1346,19 @@ Description: description of block group #, census tract #, county, and state of 
 
 Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
 
-#### estimate_total_below, estimate_total_above
+#### estimate_total
 
 Type: integer
 
-Description: number of individuals within poverty status group (above poverty line or below)
+Description: total number of individuals sampled within census block group
+
+Values: E.g 501
+
+#### total_below, total_above
+
+Type: integer
+
+Description: number of individuals within poverty status group (above poverty line or below poverty line)
 
 Values: E.g 501
 
