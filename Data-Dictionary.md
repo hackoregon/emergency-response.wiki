@@ -26,13 +26,20 @@ What follows is a hierarchy of the tables in the `fire` schema.  For one table t
 * [[fblocks|Data-Dictionary#fblocks-table]]
 * [[fma_shapes|Data-Dictionary#fma_shapes-table]]
 
+
+* [[census_educational_attainment|Data-Dictionary#census_educational_attainment-table]]
+* [[census_food_stamps|Data-Dictionary#census_food_stamps-table]]
+* [[census_geographical_mobility|Data-Dictionary#census_geographical_mobility-table]]
+* [[census_health_insurance|Data-Dictionary#census_health_insurance-table]]
 * [[census_household_income|Data-Dictionary#census_household_income-table]]
 * [[census_household_language|Data-Dictionary#census_household_language-table]]
 * [[census_households_65plus|Data-Dictionary#census_households_65plus-table]]
 * [[census_housing_tenure|Data-Dictionary#census_housing_tenure-table]]
 * [[census_median_household_income|Data-Dictionary#census_median_household_income-table]]
+* [[census_poverty_status_individuals|Data-Dictionary#census_poverty_status_individuals-table]]
 * [[census_race|Data-Dictionary#census_race-table]]
 * [[census_total_population|Data-Dictionary#census_total_population]]
+
 
 
 ## Data
@@ -766,6 +773,234 @@ Values: E.g. 0.0652354415462964, 0.577474558356363, 0.000152756087330549
 
 ~~ 
 
+### census_educational_attainment
+
+Description: ACS census block group data on EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER (Table [B15003](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B15003#main_content)), 28 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: number of individuals in the block group sample
+
+Values: E.g 501
+
+#### no_school_completed, nursery_school, kindergarten, first_grade, etc.
+
+Type: integer
+
+Description: number of individuals in each education grouping (highest level of educational attainment achieved)
+
+Values: E.g 501
+
+~~ 
+
+### census_food_stamps
+
+Description: ACS census block group data on RECEIPT OF FOOD STAMPS/SNAP IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR HOUSEHOLDS (Table [B22010](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B22010#main_content)), 10 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: number of households in the block group sample
+
+Values: E.g 501
+
+#### hh_rec_fs
+
+Type: integer
+
+Description: number of households that received Food Stamps/SNAP in the past 12 months
+
+Values: E.g 501
+
+#### hh_rec_fs_omo_w_disability
+
+Type: integer
+
+Description: number of households that received Food Stamps/SNAP in the past 12 months, households with 1 or more persons with a disability
+
+Values: E.g 501
+
+#### hh_rec_fs_no_disability
+
+Type: integer
+
+Description: number of households that received Food Stamps/SNAP in the past 12 months, households with no persons with a disability
+
+Values: E.g 501
+
+#### hh_dn_rec_fs
+
+Type: integer
+
+Description: Household that did not receive Food Stamps/SNAP in the past 12 months
+
+Values: E.g 501
+
+#### hh_dn_rec_fs_omo_w_disability
+
+Type: integer
+
+Description: Household that did not receive Food Stamps/SNAP in the past 12 months, households with 1 or more persons with a disability
+
+Values: E.g 501
+
+#### hh_dn_rec_fs_no_disability
+
+Type: integer
+
+Description: Household that did not receive Food Stamps/SNAP in the past 12 months, households with no persons with a disability
+
+Values: E.g 501
+
+~~ 
+
+### census_geographical_mobility
+
+Description: ACS census block group data on GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES (Population 1 year and over living in a Metropolitan Statistical Area in the United States)  (Table [B07201](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B07201#main_content)), 17 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: number of individuals in the block group sample
+
+Values: E.g 501
+
+#### same_house_one_yr, diff_house_us_one_yr, diff_house_us_one_yr_same_metro, etc.
+
+Type: integer
+
+Description: number of households in each yearly income bucket
+
+Values: E.g 501
+
+~~ 
+
+### census_health_insurance table
+
+Description: ACS census block group data on TYPES OF HEALTH INSURANCE COVERAGE (db table is an aggregated version of the original ACS table; it does not distinguish between different age groups and only indicates whether an individual has insurance or not  (Table [B27010](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B27010#main_content)), 5 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### total
+
+Type: integer
+
+Description: number of individuals in the block group sample
+
+Values: E.g 501
+
+#### with_health_insurance, no_health_insurance etc.
+
+Type: integer
+
+Description: number of individuals in each insurance status group
+
+Values: E.g 501
+
+~~ 
+
 ### census_household_income table
 
 Description: ACS census block group data on HOUSEHOLD INCOME IN THE PAST 12 MONTHS (IN 2015 INFLATION-ADJUSTED DOLLARS) (Table [B19001](https://factfinder.census.gov/faces/tableservices/jsf/pages/productview.xhtml?pid=ACS_05_EST_B19001&prodType=table)), 20 columns
@@ -1077,6 +1312,45 @@ Values: E.g 501
 Type: integer
 
 Description: median household income for the census block group
+
+Values: E.g 501
+
+~~
+
+### census_poverty_status_individuals table
+
+Description: ACS census block group data on POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT ([TABLE B17021](https://factfinder.census.gov/faces/affhelp/jsf/pages/metadata.xhtml?lang=en&type=table&id=table.en.ACS_15_5YR_B17021#main_content)), 5 columns
+
+#### id
+
+Type: character varying (21)
+
+Description: Long form FIPS GEOID of census block group (includes country)
+
+Values: E.g. 1500000US410510001001
+
+
+#### id2
+
+Type: character varying (12)
+
+Description: census block group GEOID (standard abbreviated form)
+
+Values: E.g. 410510001001
+
+#### geography
+
+Type: character varying (60)
+
+Description: description of block group #, census tract #, county, and state of the geography
+
+Values: "Block Group 1, Census Tract 1, Multnomah County, Oregon"
+
+#### estimate_total_below, estimate_total_above
+
+Type: integer
+
+Description: number of individuals within poverty status group (above poverty line or below)
 
 Values: E.g 501
 
