@@ -644,7 +644,15 @@ Type: integer
 
 Description: The code for a Fire Management Area
 
-Values: 2 digit numbers 01-31 
+Values: 2 digit numbers 01-31
+
+#### FMA (foreign key to [[FMA|Data-Dictionary#incident-table]])
+
+Type: string
+
+Description: The code for the fire blocks
+
+Values: Mostly 4-digit numbers. Several have an "R" suffix. (e.g. 0103, 1060, 0201R)
 
 #### JURISDICT 
 
