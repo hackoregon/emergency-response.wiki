@@ -646,7 +646,7 @@ Description: The code for a Fire Management Area
 
 Values: 2 digit numbers 01-31
 
-#### FMA (foreign key to [[FMA|Data-Dictionary#incident-table]])
+#### resp_zone (foreign key to [[fireblock|Data-Dictionary#incident-table]])
 
 Type: string
 
@@ -660,7 +660,16 @@ Type: string
 
 Description: Jurisdiction. Not sure exactly what this is. Those with the RP make up the majority of Portland. RX's are in the river or near airport. RA covers the airport. 
 
-Values: RX, RP, RG, RA
+Values:
+
+RX = location where the Port of Portland (RA) will respond in tandem with either Portland Fire (RP) or Gresham Fire (RG), depending on the location.
+RP = Resource Portland, Portland Fire
+RG = Resource Gresham, Gresham Fire
+RA = Resource Airport, Port of Portland Fire
+RC = Resource Corbett, Corbett Volunteer Fire
+RS = Resource Sauvie, Sauvie Island Volunteer Fire
+RO = Resource Other, services provided by another agency besides those listed above
+
 
 #### DIST_GROUP
 
@@ -668,7 +677,13 @@ Type: string
 
 Description:  District Group. Also not positive what this is. FP is all of Portland (except the PDX). FG are the fireblocks that cross into Gresham. FA are fireblocks covering the PDX). 
 
-Values: FA, FG, FP
+Values: 
+
+FP = Fire Portland, used by the dispatchers for status screen and incident monitoring
+FG = Fire Gresham, (same reason)
+FA = Fire Airport, (same reason)
+FC = Fire Corbett, (same reason)
+FS = Fire Sauvie, (same reason)
 
 #### Notes
 
