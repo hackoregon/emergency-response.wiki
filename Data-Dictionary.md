@@ -39,7 +39,7 @@ What follows is a hierarchy of the tables in the `fire` schema.  For one table t
 * [[census_poverty_status_individuals|Data-Dictionary#census_poverty_status_individuals-table]]
 * [[census_race|Data-Dictionary#census_race-table]]
 * [[census_total_population|Data-Dictionary#census_total_population]]
-
+* [[fma_api_rollup|Data-Dictionary#fma_api_rollup]]
 
 
 ## Data
@@ -1480,3 +1480,145 @@ Description: total number of individuals in census block group sample
 Values: E.g 501
 
 ~~
+
+### fma_api_rollup table
+
+Description: Summary table to serve demographic and response time rollup stats to API
+
+#### fma
+
+Type: character varying (2)
+
+Description: PF&R fire management area
+
+Values: E.g 01, 19, 21
+
+#### fma_population_total
+
+Type: integer
+
+Description: population estimate of the fma 
+
+Values: E.g 7333, 15268
+
+#### percent_owner_occ_hh
+
+Type: double precision
+
+Description: estimated % of households that are owner occupied within FMA
+
+Values: E.g .2145605
+
+#### percent_renter_occ_hh
+
+Type: double precision
+
+Description: estimated % of households that are renter occupied within FMA
+
+Values: E.g .2145605
+
+#### median_hh_income
+
+Type: integer
+
+Description: estimate of fma median household income
+
+Values: E.g 31171, 137883
+
+#### percent_w_hinsurance
+
+Type: double precision
+
+Description: estimated % of individuals with health insurance within FMA
+
+Values: E.g .2145605
+
+#### percent_wo_hinsurance
+
+Type: double precision
+
+Description: estimated % of individuals without health insurance within FMA
+
+Values: E.g .2145605
+
+
+#### percent_college_grad_or_higher
+
+Type: double precision
+
+Description: estimated % of individuals with at least a college degree (including graduate and professional degrees)
+
+Values: E.g .2145605
+
+
+#### percent_rec_fs
+
+Type: double precision
+
+Description: estimated % of individuals within FMA receiving food stamps/SNAP
+
+Values: E.g .2145605
+
+#### percent_total_lesh
+
+Type: double precision
+
+Description: estimated % of households within FMA that are LIMITED ENGLISH SPEAKING HOUSEHOLDS
+
+Values: E.g .2145605
+
+#### percent_total_lesh
+
+Type: double precision
+
+Description: estimated % of households within FMA that are LIMITED ENGLISH SPEAKING HOUSEHOLDS
+
+Values: E.g .2145605
+
+#### percent_non_white
+
+Type: double precision
+
+Description: estimated % of individuals within FMA that non-white (race classification)
+
+Values: E.g .2145605
+
+#### percent_below_pov
+
+Type: double precision
+
+Description: estimated % of individuals within FMA that are below poverty level
+
+Values: E.g .2145605
+
+#### percent_member_65plus
+
+Type: double precision
+
+Description: estimated % of households within FMA that have at least one member aged 65 years or older
+
+Values: E.g .2145605
+
+#### percent_diff_area
+
+Type: double precision
+
+Description: estimated % of individuals within FMA that were living outside of PDX metro area one year ago 
+
+Values: E.g .2145605
+
+#### median_response_time
+
+Type: double precision
+
+Description: median response time for FMA
+
+Values: E.g 4.6166666667
+
+#### ave_weekly_incidents
+
+Type: double precision
+
+Description: the average number of incidents per week for FMA
+
+Values: E.g 513, 152
