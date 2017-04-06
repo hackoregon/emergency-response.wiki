@@ -1485,7 +1485,7 @@ Values: E.g 501
 
 Description: Summary table to serve demographic and response time rollup stats to API
 
-#### fma
+#### fma (primary key)
 
 Type: character varying (2)
 
